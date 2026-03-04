@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Pacifico&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(-45deg,#ff9ec4,#ffc2d1,#ffb3c6,#ff8fab);
+    background-size:400% 400%;
+    animation:gradientPink 10s ease infinite;
+}
+
+/* 🌸 Animation fond rose */
+@keyframes gradientPink{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    background:rgba(255,255,255,0.35);
+    backdrop-filter:blur(18px);
+    padding:45px 35px;
+    border-radius:35px;
+    text-align:center;
+    width:360px;
+    box-shadow:0 15px 40px rgba(255,105,180,0.25);
+    animation:fadeIn 1.2s ease, floatCard 4s ease-in-out infinite;
+}
+
+/* ✨ Apparition */
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(30px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* 💫 Effet flottant */
+@keyframes floatCard{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+}
+
+.profile-img{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+    box-shadow:0 0 25px rgba(255,105,180,0.6);
+    margin-bottom:20px;
+    transition:0.4s;
+}
+
+.profile-img:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 35px rgba(255,20,147,0.9);
+}
+
+h1{
+    font-family:'Pacifico', cursive;
+    font-size:24px;
+    color:#ff1493;
+    margin-bottom:10px;
+    text-shadow:0 0 10px rgba(255,20,147,0.4);
+}
+
+.subtitle{
+    font-size:14px;
+    color:#b03060;
+    margin-bottom:20px;
+}
+
+.about{
+    font-size:14px;
+    color:#5c2a42;
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+.socials{
+    margin-bottom:20px;
+}
+
+.socials a{
+    text-decoration:none;
+    display:inline-block;
+    margin:6px;
+    padding:10px 18px;
+    border-radius:25px;
+    background:linear-gradient(135deg,#ff69b4,#ff1493);
+    color:white;
+    font-weight:500;
+    font-size:13px;
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(255,20,147,0.4);
+}
+
+.socials a:hover{
+    transform:translateY(-4px) scale(1.05);
+    box-shadow:0 10px 25px rgba(255,20,147,0.6);
+}
+
+.quote{
+    font-size:13px;
+    font-style:italic;
+    color:#8b005d;
+    margin-top:15px;
+}
+@media (max-width:480px){
+
+    body{
+        padding:10px;
+    }
+
+    .card{
+        width:100%;
+        max-width:100%;
+        padding:35px 25px;
+        border-radius:25px;
+    }
+
+    .profile-img{
+        width:120px;
+        height:120px;
+    }
+
+    h1{
+        font-size:22px;
+    }
+
+    .about{
+        font-size:14px;
+    }
+
+}
